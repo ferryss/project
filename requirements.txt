@@ -1,0 +1,9 @@
+# ECP爬虫依赖
+playwright>=1.40.0
+python-dotenv>=1.0.0
+anthropic>=0.18.0
+openai>=1.12.0
+
+# 运行前需要执行:
+# playwright install chromium
+# playwright install-deps
